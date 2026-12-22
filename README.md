@@ -1,5 +1,7 @@
 ## PC Status Physical Monitoring Table
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 - **1. All materials are not for commercial use; please credit the source when sharing [Hyperlink]**
 - **2. The copyright of the dial images belongs to the original author**
 - **3. Adjust the size of the 3D print model according to the slicer software's units (the units used during creation are centimeters). It is recommended to use KT board to make the shell, as it is more cost-effective**
