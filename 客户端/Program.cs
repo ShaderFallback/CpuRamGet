@@ -136,7 +136,7 @@ namespace ConsoleApp1
                         {
                             if (sensor.SensorType == SensorType.Load)
                             {
-                                if (sensor != null && sensor.Value != null)
+                                if (sensor != null && sensor.Value != null && sensor.Index == 0)
                                 {
                                     ramLoad = (double)sensor.Value;
                                 }
